@@ -1,0 +1,12 @@
+TICKET REPORT
+-----------------
+Total Tickets: 7
+Open Tickets: 2
+Closed Tickets: 5
+
+CATEGORY COUNTS
+-----------------
+Login: 2
+Billing: 2
+System Outage: 2
+Password Reset: 1

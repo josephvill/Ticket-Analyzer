@@ -1,0 +1,8 @@
+ticket_id,customer,severity,status,category,response_time_hours
+1001,Acme Corp,High,Closed,Login,2
+1002,Beta Inc,Low,Closed,Billing,12
+1003,Acme Corp,Critical,Open,System Outage,1
+1004,Gamma LLC,Medium,Closed,Login,5
+1005,Beta Inc,High,Open,Billing,8
+1006,Delta Co,Low,Closed,Password Reset,1
+1007,Acme Corp,High,Closed,System Outage,3
